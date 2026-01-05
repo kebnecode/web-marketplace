@@ -1,0 +1,42 @@
+.wallet-button {
+  margin-left: 15px;
+}
+
+.connected-wallet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2ecc71;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.wallet-address,
+.wallet-balance {
+  font-size: 0.9rem;
+}
+
+.btn-connect {
+  background-color: #9b59b6;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-disconnect {
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btn-connect:hover,
+.btn-disconnect:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
